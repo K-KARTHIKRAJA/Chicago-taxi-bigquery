@@ -1,0 +1,10 @@
+payment_type,trips,pct_of_trips,tip_pct_of_fare
+Credit Card,12360378,45.8,22.3
+Cash,11514694,42.7,0.0
+Prcard,1259562,4.7,0.8
+Mobile,1072519,4.0,19.7
+Unknown,723836,2.7,0.1
+No Charge,38658,0.1,0.8
+Dispute,11283,0.0,0.0
+Prepaid,848,0.0,0.0
+Pcard,454,0.0,0.3
